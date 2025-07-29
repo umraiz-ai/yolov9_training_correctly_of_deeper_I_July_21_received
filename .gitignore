@@ -1,0 +1,59 @@
+# Training outputs and cache folders
+__pycache__/
+20250728_083757/
+20250728_084226/
+20250728_085213/
+runs/
+
+# Python cache
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Training artifacts
+*.pt
+*.onnx
+*.tachy
+*.weights
+
+# Logs
+*.log
+training_log*.txt
+nohup.out
+
+# Data files (optional - uncomment if you want to exclude)
+# data/images/
+# *.jpg
+# *.jpeg
+# *.png
+# *.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TACHY compiler outputs
+*.out
+temp/
