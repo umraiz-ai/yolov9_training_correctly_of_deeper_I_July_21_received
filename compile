@@ -11,9 +11,9 @@ PRE_PARAM_DIR = "/home/contil/umraiz/yolov9_deep_I_July_21/runs/train/exp19/weig
 # OPT_PARAM_DIR = "runs/train/bsnet-t-o/weights"
 OPT_PARAM_DIR = "/home/contil/umraiz/yolov9_deep_I_July_21/runs/train/exp20/weights"
 
-ONNX_INPUT_SHAPE = "1 3 256 416"    # (B,C,H,W)
-TACHY_INPUT_SHAPE = "1 256 416 3"   # (B,H,W,C)
-#######################################################
+ONNX_INPUT_SHAPE = "1 3 320 416"    # (B,C,H,W)
+TACHY_INPUT_SHAPE = "1 320 416 3"   # (B,H,W,C)
+########################################################
 
 #######################################################
 TRAIN_FILE_TYPE = "pt_yolov9"
